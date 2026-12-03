@@ -72,8 +72,10 @@ class Strata2P_sim:
     #Control experiment by setting appropriate BC RULES. For example,
     #  once heater temp gets to a set_temp, switch from dT/dr BC to
     #  a constant T BC (neumann->dirachlet)
-    def experiment_control(self):
-        if(self.debug):
+    def experiment_control(self, j, target):
+        if(self.debug): 
+            if (self.Temp[0, j]==target):
+                
             print('Experiment Control')
         return #TODO
         
