@@ -1,6 +1,6 @@
 import numpy as np
 import matplotlib.pyplot as plt
-
+# Begin working on experiment control
 class Strata2P_sim:
     def __init__(self, simulant = 'JSC1', r_heater=.3175, r_chamber=2,dr=.01,t=3600,dt=1,debug=False,
                 inner_bc_type="Type 1",
@@ -72,8 +72,10 @@ class Strata2P_sim:
     #Control experiment by setting appropriate BC RULES. For example,
     #  once heater temp gets to a set_temp, switch from dT/dr BC to
     #  a constant T BC (neumann->dirachlet)
-    def experiment_control(self):
-        if(self.debug):
+    def experiment_control(self, j, target):
+        if(self.debug): 
+            if (self.Temp[0, j]==target):
+                
             print('Experiment Control')
         return #TODO
         
