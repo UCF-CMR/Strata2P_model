@@ -1,6 +1,6 @@
 import numpy as np
 import matplotlib.pyplot as plt
-
+# Begin working on experiment control
 class Strata2P_sim:
     def __init__(self, simulant = 'JSC1', r_heater=.3175, r_chamber=2,dr=.01,t=3600,dt=1,debug=False,
                 inner_bc_type="Type 1",
